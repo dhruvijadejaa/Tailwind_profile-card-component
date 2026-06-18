@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="./images/favicon-32x32.png"
+  />
+  <title>Profile card component</title>
+</head>
+
+<body>
+
+  <main class="min-h-screen w-full bg-[var(--bg-blue)] flex justify-center items-center">
+    <section class="w-[320px] sm:w-[350px] bg-white rounded-xl overflow-hidden shadow-lg">
+
+      <!-- Background image + profile image -->
+      <div class="relative">
+        <img 
+          src="images/bg-pattern-card.svg"
+          alt=""
+          class="w-full h-32 sm:h-36 object-cover"
+        />
+        <img
+          src="images/image-victor.jpg"
+          alt=""
+          class="w-24 h-24 sm:w-24 sm:h-24 rounded-full border-4 border-white absolute left-1/2 -translate-x-1/2 -bottom-12"
+        />
+      </div>
+
+
+      <!-- Profile info -->
+      <div class="mt-16 mb-8 text-center">
+        <p class="font-bold text-lg">
+          Victor Crest
+          <span class="font-light text-gray-500">26</span>
+        </p>
+        <p class="text-gray-500">
+          London
+        </p>
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-gray-200"></div>
+
+      <!-- Stats -->
+      <div class="flex justify-around text-center py-6">
+        <div>
+          <p class="font-bold">80K</p>
+          <span class="text-sm text-gray-500">
+            Followers
+          </span>
+        </div>
+
+        <div>
+          <p class="font-bold">803K</p>
+          <span class="text-sm text-gray-500">
+            Likes
+          </span>
+        </div>
+
+
+        <div>
+          <p class="font-bold">1.4K</p>
+          <span class="text-sm text-gray-500">
+            Photos
+          </span>
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+
+  <footer class="text-center text-xs">
+    Challenge by
+    <a 
+      href="https://www.frontendmentor.io?ref=challenge"
+      class="text-blue-600"
+    >
+      Frontend Mentor
+    </a>.
+    Coded by Your Name Here.
+  </footer>
+
+
+</body>
+</html>

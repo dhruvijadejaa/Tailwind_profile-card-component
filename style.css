@@ -1,0 +1,14 @@
+@import "tailwindcss";
+/* - Mobile: 375px
+- Desktop: 1440px */
+
+:root{
+    --bg-blue: hsl(185, 75%, 39%);
+    --bg-navy: hsl(229, 23%, 23%);
+    --bg-gray: hsl(227, 10%, 46%);
+
+    --bg-gray-neutral: hsl(225, 10%, 92%);
+
+    --font-size: 18px;
+}
+
